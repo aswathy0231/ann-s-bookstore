@@ -1,0 +1,71 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+/* Book Section */
+.bookcollection {
+    background-color: #ffe4d6;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#booklist {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+/* Cards */
+.card {
+    background-color: white;
+    width: 150px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease; 
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 70%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card h3 {
+    margin: 15px 0 5px;
+}
+
+.card p {
+    color: #777;
+}
+
+/* Buttons */
+.card button {
+    background-color: #e36464;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.card button:hover {
+    background-color: #c94c4c;
+}
+
+/* See More */
+.home {
+    display: inline-block;
+    margin-top: 30px;
+    text-decoration: none;
+    color: #e36464;
+    font-weight: bold;
+}
